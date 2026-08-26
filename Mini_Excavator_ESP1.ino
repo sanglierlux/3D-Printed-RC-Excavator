@@ -44,7 +44,7 @@ ControllerPtr myControllers[BP32_MAX_GAMEPADS];
 #define thumb1 2
 
 unsigned long lastInputTime = 0;
-const unsigned long INPUT_TIMEOUT = 40;  // ms — adjust if needed
+const unsigned long INPUT_TIMEOUT = 250;  // ms — adjust if needed
 
 
 Servo attachmentServo;
