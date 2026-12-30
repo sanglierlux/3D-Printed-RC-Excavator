@@ -57,7 +57,7 @@ Tested with a PS4 controller.
 | L1 / R1 | Left / right track forward |
 | L2 / R2 | Left / right track backward |
 | D-pad up/down | Thumb |
-| D-pad left / right, 3 quick presses | Quick coupler, one position / the other |
+| D-pad left / right, 3 quick presses | Lock / unlock the quick coupler |
 | Square / Circle | Claw rotation (optional claw) |
 | Triangle / Cross | Open or close the claw |
 | R3 (press the right stick) | Cab lights |
@@ -88,9 +88,9 @@ To pair a controller, hold Share and PS until its light flashes quickly.
 
 ### Check the directions
 
-The motor wires decide which way each movement goes, so check them all on your excavator. When one goes the wrong way, set its `REVERSE_...` line at the top of `Excavator.ino` to `true`. When L1 and L2 drive the right track, set `SWAP_TRACKS` to `true`.
+On our excavator, every movement goes the right way with the settings as they are. The motor wires decide this, so check yours. When one goes the wrong way, set its `REVERSE_...` line at the top of `Excavator.ino` to `true`. When L1 and L2 drive the right track, set `SWAP_TRACKS` to `true`.
 
-Also check which coupler position locks the tool before you lift anything. The positions, `COUPLER_LEFT` and `COUPLER_RIGHT`, are those of the original sketch.
+On ours, D-pad left locks the quick coupler (`COUPLER_LEFT`, 10 degrees) and D-pad right unlocks it (`COUPLER_RIGHT`, 170 degrees). These are the positions of the original sketch. Check that yours locks the same way before you lift anything.
 
 ### Tune the turret
 
